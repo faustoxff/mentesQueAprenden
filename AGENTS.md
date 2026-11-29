@@ -13,6 +13,7 @@ Más detalle en [docs/GUIA-DEL-CODIGO.md](docs/GUIA-DEL-CODIGO.md) (cómo está 
 - Antes de commitear: `npm test` y `npm run lint` en `server` y `client`. Los tests unitarios no usan red ni credenciales (Supabase falso: `server/__tests__/unit/helpers/fakeDb.js`). No bajes los pisos de cobertura (`server/jest.config.js`, `client/vite.config.js`).
 - Tests con IDs `CP-U…` (unitarios), `CP-A…` (API), `CP-E…` (E2E), estilo preparar → ejecutar → verificar, un comportamiento por test. Cada ID nuevo va a `testing/trazabilidad.md`.
 - Commits chicos y en español.
+- **Nada va directo a `master`, y se mergea solo con el CI en verde.** Cada cambio va en su rama (`fix/...`, `feat/...`) con un PR a `master`. Se espera a que terminen **Tests** y **CodeQL**, y se mergea solo si pasan los dos. Si falla alguno, se arregla en la rama y se vuelve a esperar. Un push a `master` publica en Vercel, así que mergear es publicar. GitHub todavía no lo exige (`master` no tiene protección de rama), así que depende de cada uno.
 
 ## Arquitectura del backend (decisiones)
 
