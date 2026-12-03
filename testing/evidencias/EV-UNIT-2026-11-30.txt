@@ -1,0 +1,345 @@
+
+> clinica-server@1.0.0 test:coverage
+> cross-env NODE_ENV=test TZ=America/Argentina/Buenos_Aires jest --runInBand --selectProjects unit --coverage
+
+Running one project: unit
+PASS unit __tests__/unit/rutas-api.test.js
+  ● Console
+
+    console.error
+      SyntaxError: Unexpected end of JSON input
+          at JSON.parse (<anonymous>)
+          at parse (/Users/juancruzrodriguez/Documents/IDRATDS/MentesQueAprenden/node_modules/body-parser/lib/types/json.js:92:19)
+          at /Users/juancruzrodriguez/Documents/IDRATDS/MentesQueAprenden/node_modules/body-parser/lib/read.js:128:18
+          at AsyncResource.runInAsyncScope (node:async_hooks:214:14)
+          at invokeCallback (/Users/juancruzrodriguez/Documents/IDRATDS/MentesQueAprenden/node_modules/raw-body/index.js:238:16)
+          at done (/Users/juancruzrodriguez/Documents/IDRATDS/MentesQueAprenden/node_modules/raw-body/index.js:227:7)
+          at IncomingMessage.onEnd (/Users/juancruzrodriguez/Documents/IDRATDS/MentesQueAprenden/node_modules/raw-body/index.js:287:7)
+          at IncomingMessage.emit (node:events:519:28)
+          at endReadableNT (node:internal/streams/readable:1698:12)
+          at processTicksAndRejections (node:internal/process/task_queues:90:21)
+
+      104 | // Error handler
+      105 | app.use((err, req, res, next) => {
+    > 106 |   console.error(err.stack);
+          |           ^
+      107 |   res.status(500).json({ error: 'Error interno del servidor' });
+      108 | });
+      109 |
+
+      at error (src/index.js:106:11)
+      at Layer.handle_error (../node_modules/express/lib/router/layer.js:71:5)
+      at trim_prefix (../node_modules/express/lib/router/index.js:326:13)
+      at ../node_modules/express/lib/router/index.js:286:9
+      at Function.process_params (../node_modules/express/lib/router/index.js:346:12)
+      at next (../node_modules/express/lib/router/index.js:280:10)
+      at Layer.handle_error (../node_modules/express/lib/router/layer.js:67:12)
+      at trim_prefix (../node_modules/express/lib/router/index.js:326:13)
+      at ../node_modules/express/lib/router/index.js:286:9
+      at Function.process_params (../node_modules/express/lib/router/index.js:346:12)
+      at next (../node_modules/express/lib/router/index.js:280:10)
+      at Layer.handle_error (../node_modules/express/lib/router/layer.js:67:12)
+      at trim_prefix (../node_modules/express/lib/router/index.js:326:13)
+      at ../node_modules/express/lib/router/index.js:286:9
+      at Function.process_params (../node_modules/express/lib/router/index.js:346:12)
+      at next (../node_modules/express/lib/router/index.js:280:10)
+      at Layer.handle_error (../node_modules/express/lib/router/layer.js:67:12)
+      at trim_prefix (../node_modules/express/lib/router/index.js:326:13)
+      at ../node_modules/express/lib/router/index.js:286:9
+      at Function.process_params (../node_modules/express/lib/router/index.js:346:12)
+      at next (../node_modules/express/lib/router/index.js:280:10)
+      at Layer.handle_error (../node_modules/express/lib/router/layer.js:67:12)
+      at trim_prefix (../node_modules/express/lib/router/index.js:326:13)
+      at ../node_modules/express/lib/router/index.js:286:9
+      at Function.process_params (../node_modules/express/lib/router/index.js:346:12)
+      at next (../node_modules/express/lib/router/index.js:280:10)
+      at ../node_modules/body-parser/lib/read.js:130:7
+      at invokeCallback (../node_modules/raw-body/index.js:238:16)
+      at done (../node_modules/raw-body/index.js:227:7)
+      at IncomingMessage.onEnd (../node_modules/raw-body/index.js:287:7)
+
+    console.error
+      PayloadTooLargeError: request entity too large
+          at readStream (/Users/juancruzrodriguez/Documents/IDRATDS/MentesQueAprenden/node_modules/raw-body/index.js:163:17)
+          at getRawBody (/Users/juancruzrodriguez/Documents/IDRATDS/MentesQueAprenden/node_modules/raw-body/index.js:116:12)
+          at read (/Users/juancruzrodriguez/Documents/IDRATDS/MentesQueAprenden/node_modules/body-parser/lib/read.js:79:3)
+          at jsonParser (/Users/juancruzrodriguez/Documents/IDRATDS/MentesQueAprenden/node_modules/body-parser/lib/types/json.js:138:5)
+          at Layer.handle [as handle_request] (/Users/juancruzrodriguez/Documents/IDRATDS/MentesQueAprenden/node_modules/express/lib/router/layer.js:95:5)
+          at trim_prefix (/Users/juancruzrodriguez/Documents/IDRATDS/MentesQueAprenden/node_modules/express/lib/router/index.js:328:13)
+          at /Users/juancruzrodriguez/Documents/IDRATDS/MentesQueAprenden/node_modules/express/lib/router/index.js:286:9
+          at Function.process_params (/Users/juancruzrodriguez/Documents/IDRATDS/MentesQueAprenden/node_modules/express/lib/router/index.js:346:12)
+          at next (/Users/juancruzrodriguez/Documents/IDRATDS/MentesQueAprenden/node_modules/express/lib/router/index.js:280:10)
+          at /Users/juancruzrodriguez/Documents/IDRATDS/MentesQueAprenden/node_modules/express-rate-limit/dist/index.cjs:807:7
+          at /Users/juancruzrodriguez/Documents/IDRATDS/MentesQueAprenden/node_modules/express-rate-limit/dist/index.cjs:691:5
+
+      104 | // Error handler
+      105 | app.use((err, req, res, next) => {
+    > 106 |   console.error(err.stack);
+          |           ^
+      107 |   res.status(500).json({ error: 'Error interno del servidor' });
+      108 | });
+      109 |
+
+      at error (src/index.js:106:11)
+      at Layer.handle_error (../node_modules/express/lib/router/layer.js:71:5)
+      at trim_prefix (../node_modules/express/lib/router/index.js:326:13)
+      at ../node_modules/express/lib/router/index.js:286:9
+      at Function.process_params (../node_modules/express/lib/router/index.js:346:12)
+      at next (../node_modules/express/lib/router/index.js:280:10)
+      at Layer.handle_error (../node_modules/express/lib/router/layer.js:67:12)
+      at trim_prefix (../node_modules/express/lib/router/index.js:326:13)
+      at ../node_modules/express/lib/router/index.js:286:9
+      at Function.process_params (../node_modules/express/lib/router/index.js:346:12)
+      at next (../node_modules/express/lib/router/index.js:280:10)
+      at Layer.handle_error (../node_modules/express/lib/router/layer.js:67:12)
+      at trim_prefix (../node_modules/express/lib/router/index.js:326:13)
+      at ../node_modules/express/lib/router/index.js:286:9
+      at Function.process_params (../node_modules/express/lib/router/index.js:346:12)
+      at next (../node_modules/express/lib/router/index.js:280:10)
+      at Layer.handle_error (../node_modules/express/lib/router/layer.js:67:12)
+      at trim_prefix (../node_modules/express/lib/router/index.js:326:13)
+      at ../node_modules/express/lib/router/index.js:286:9
+      at Function.process_params (../node_modules/express/lib/router/index.js:346:12)
+      at next (../node_modules/express/lib/router/index.js:280:10)
+      at Layer.handle_error (../node_modules/express/lib/router/layer.js:67:12)
+      at trim_prefix (../node_modules/express/lib/router/index.js:326:13)
+      at ../node_modules/express/lib/router/index.js:286:9
+      at Function.process_params (../node_modules/express/lib/router/index.js:346:12)
+      at next (../node_modules/express/lib/router/index.js:280:10)
+      at onfinished (../node_modules/body-parser/lib/read.js:102:9)
+      at listener (../node_modules/on-finished/index.js:170:15)
+      at onFinish (../node_modules/on-finished/index.js:101:5)
+      at callback (../node_modules/ee-first/index.js:55:10)
+      at IncomingMessage.onevent (../node_modules/ee-first/index.js:93:5)
+
+PASS unit __tests__/unit/ia-modelo-mockeado.test.js
+  ● Console
+
+    console.error
+      IA error (respuesta parcial): Request timed out.
+
+      361 |       // igual (las tarjetas los muestran) en vez de perder todo el pedido.
+      362 |       if (!toolResults.length) throw err;
+    > 363 |       console.error('IA error (respuesta parcial):', err.message, err.upstreamDetail || '');
+          |               ^
+      364 |       return { message: 'Consulté los datos, pero no llegué a redactar la respuesta. Probá preguntarme de nuevo.', tool_results: toolResults };
+      365 |     }
+      366 |   }
+
+      at ChatService.error [as chat] (src/services/ChatService.js:363:15)
+      at Object.<anonymous> (__tests__/unit/ia-modelo-mockeado.test.js:449:17)
+
+    console.error
+      No se pudo consultar el uso de IA: sin red
+
+      138 |       }
+      139 |     } catch (err) {
+    > 140 |       console.error('No se pudo consultar el uso de IA:', err.message);
+          |               ^
+      141 |     }
+      142 |     return { openrouter: uso, respaldo_configurado: hayRespaldo() };
+      143 |   },
+
+      at Object.error [as usoDelDia] (src/services/clienteIA.js:140:15)
+      at Object.<anonymous> (__tests__/unit/ia-modelo-mockeado.test.js:613:5)
+
+PASS unit __tests__/unit/ia-service.test.js
+PASS unit __tests__/unit/chat-servicios.test.js
+PASS unit __tests__/unit/pacientes-derivaciones.test.js
+PASS unit __tests__/unit/fecha-nacimiento.test.js
+PASS unit __tests__/unit/auth-archivos-auditoria.test.js
+PASS unit __tests__/unit/turnos-consultorios.test.js
+PASS unit __tests__/unit/validacion.test.js
+PASS unit __tests__/unit/turno-service.test.js
+PASS unit __tests__/unit/paciente-service.test.js
+PASS unit __tests__/unit/config-supabase.test.js
+PASS unit __tests__/unit/auth-middleware.test.js
+  ● Console
+
+    console.error
+      Error verificando la sesión: fetch failed
+
+      37 |   } catch (err) {
+      38 |     // Express 4 no captura rechazos de funciones async: sin esto el pedido quedaba colgado.
+    > 39 |     console.error('Error verificando la sesión:', err.message);
+         |             ^
+      40 |     res.status(503).json({ error: 'No se pudo verificar la sesión, probá de nuevo' });
+      41 |   }
+      42 | }
+
+      at error (src/middleware/auth.js:39:13)
+      at Object.<anonymous> (__tests__/unit/auth-middleware.test.js:54:5)
+
+PASS unit __tests__/unit/sesion-consultorio.test.js
+PASS unit __tests__/unit/repositorios.test.js
+PASS unit __tests__/unit/pago-service.test.js
+PASS unit __tests__/unit/pago-listados.test.js
+PASS unit __tests__/unit/dni.test.js
+PASS unit __tests__/unit/derivacion-service.test.js
+PASS unit __tests__/unit/confirmacion.test.js
+PASS unit __tests__/unit/busqueda.test.js
+PASS unit __tests__/unit/archivo-service.test.js
+PASS unit __tests__/unit/informe-generator.test.js
+
+=============================== Coverage summary ===============================
+Statements   : 89.96% ( 870/967 )
+Branches     : 80.73% ( 486/602 )
+Functions    : 89.26% ( 158/177 )
+Lines        : 90.93% ( 772/849 )
+================================================================================
+------------------------|---------|----------|---------|---------|------------------------------------
+File                    | % Stmts | % Branch | % Funcs | % Lines | Uncovered Line #s                  
+------------------------|---------|----------|---------|---------|------------------------------------
+All files               |   89.96 |    80.73 |   89.26 |   90.93 |                                    
+ middleware             |     100 |    95.83 |     100 |     100 |                                    
+  auditLog.js           |     100 |      100 |     100 |     100 |                                    
+  auth.js               |     100 |    94.11 |     100 |     100 | 13                                 
+ services               |   88.65 |    78.67 |   87.23 |   89.69 |                                    
+  ArchivoService.js     |   97.61 |    92.85 |     100 |     100 | 27                                 
+  AuthService.js        |   97.91 |       95 |     100 |   97.87 | 57                                 
+  ChatService.js        |   79.37 |    68.31 |   64.28 |   81.29 | 104-107,130-138,157-218,238        
+  DerivacionService.js  |     100 |      100 |     100 |     100 |                                    
+  EvaluacionService.js  |   85.36 |    71.42 |   83.33 |   88.57 | 41-46,70-75                        
+  IAService.js          |   41.07 |    28.57 |      75 |   41.81 | 34-65,84-85,90-112,119-121,125-155 
+  PacienteService.js    |   98.66 |    84.78 |     100 |     100 | 60,63-71,134,141,165               
+  PagoService.js        |     100 |      100 |     100 |     100 |                                    
+  ProfesionalService.js |     100 |      100 |     100 |     100 |                                    
+  SesionService.js      |   90.09 |    73.62 |   81.25 |   91.08 | 26-27,53,78,132-135,253            
+  TurnoService.js       |   98.07 |    85.71 |   94.44 |     100 | 25-35,50,67-80                     
+  clienteIA.js          |    97.4 |    93.44 |     100 |   98.36 | 78                                 
+  geminiExtractor.js    |   94.11 |       85 |     100 |   95.12 | 39,90                              
+  informeGenerator.js   |     100 |    83.33 |     100 |     100 | 13-15,27                           
+ utils                  |   95.83 |    88.88 |   96.77 |   97.67 |                                    
+  busqueda.js           |   97.56 |    87.87 |     100 |     100 | 16,40,50                           
+  confirmacion.js       |   93.75 |    86.95 |     100 |     100 | 11-12,30                           
+  dni.js                |     100 |      100 |     100 |     100 |                                    
+  fechaNacimiento.js    |     100 |     87.5 |     100 |     100 | 10                                 
+  fechas.js             |   83.33 |    85.71 |   66.66 |   81.81 | 10,23                              
+  validacion.js         |     100 |      100 |     100 |     100 |                                    
+------------------------|---------|----------|---------|---------|------------------------------------
+
+Test Suites: 23 passed, 23 total
+Tests:       480 passed, 480 total
+Snapshots:   0 total
+Time:        0.769 s, estimated 1 s
+Ran all test suites.
+
+> clinica-client@1.0.0 test:coverage
+> vitest run --coverage
+
+[33mThe CJS build of Vite's Node API is deprecated. See https://vite.dev/guide/troubleshooting.html#vite-cjs-node-api-deprecated for more details.[39m
+(node:19770) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///Users/juancruzrodriguez/Documents/IDRATDS/MentesQueAprenden/client/postcss.config.js is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to /Users/juancruzrodriguez/Documents/IDRATDS/MentesQueAprenden/client/package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
+
+ RUN  v2.1.9 /Users/juancruzrodriguez/Documents/IDRATDS/MentesQueAprenden/client
+      Coverage enabled with v8
+
+ ✓ src/utils/errores.casos.test.js (10 tests) 3ms
+ ✓ src/utils/errores.test.js (8 tests) 3ms
+ ✓ src/services/api.casos.test.js (8 tests) 9ms
+ ✓ src/store/authStore.casos.test.js (7 tests) 3ms
+ ✓ src/store/authStore.test.js (6 tests) 3ms
+ ✓ src/services/api.test.js (5 tests) 87ms
+stderr | src/components/auth/ResetPasswordPage.test.jsx > ResetPasswordPage > sin token válido avisa que el link venció y no muestra el formulario
+⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition.
+⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath.
+
+stderr | src/pages/NuevoPacientePage.test.jsx > formulario de nuevo paciente > CP-U249 con el formulario vacío marca los obligatorios y no llama al servidor
+⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition.
+⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath.
+
+stderr | src/components/auth/LoginRegister.test.jsx > LoginPage > CP-U239 email y contraseña son obligatorios: con el form vacío no es válido
+⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition.
+⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath.
+
+stderr | src/pages/HistorialPage.test.jsx > HistorialPage > CP-U280 descarta la ocupación ajena y lista de lo más reciente a lo más viejo, agrupado por mes
+⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition.
+⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath.
+
+stderr | src/components/chat/PacienteFormCard.test.jsx > formulario de paciente del chat > CP-U316 con DNI 123456 avisa con el mensaje de la regla única y no envía
+⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition.
+⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath.
+
+ ✓ src/components/auth/ResetPasswordPage.test.jsx (5 tests) 488ms
+stderr | src/components/chat/ChatSidebar.test.jsx > ChatSidebar: menú > CP-U294 un profesional ve "Historial" entre Derivaciones y Cerrar sesión, y lo lleva a /historial
+⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition.
+⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath.
+
+ ✓ src/components/chat/PacienteFormCard.test.jsx (7 tests) 272ms
+stderr | src/App.rutas.test.jsx > ProtectedRoute y PublicOnlyRoute > CP-U232 sin sesión, / redirige a /login
+⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition.
+⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath.
+
+stderr | src/components/auth/LoginRegister.test.jsx > LoginPage > CP-U242 con credenciales incorrectas muestra el mensaje del servidor
+Not implemented: Window's scrollTo() method
+
+ ✓ src/components/chat/ChatSidebar.test.jsx (7 tests) 440ms
+ ✓ src/utils/exportarInformePdf.test.js (6 tests) 4ms
+stderr | src/components/auth/LoginRegister.test.jsx > LoginPage > CP-U244 si falla el envío del link, avisa con un mensaje entendible
+Not implemented: Window's scrollTo() method
+
+ ✓ src/components/ui/Modal.test.jsx (4 tests) 149ms
+ ✓ src/pages/HistorialPage.test.jsx (18 tests) 895ms
+stderr | src/pages/AgendaPage.test.jsx > AgendaPage: formulario de turno accesible > CP-U308 como profesional, "Nuevo turno" abre un diálogo y cada campo se encuentra por su label
+Warning: Function components cannot be given refs. Attempts to access this ref will fail. Did you mean to use React.forwardRef()?
+
+Check the render method of `AgendaPage`.
+    at default
+    at div
+    at div
+    at AgendaPage (/Users/juancruzrodriguez/Documents/IDRATDS/MentesQueAprenden/client/src/pages/AgendaPage.jsx:49:37)
+    at Router (/Users/juancruzrodriguez/Documents/IDRATDS/MentesQueAprenden/node_modules/react-router/dist/umd/react-router.development.js:1203:17)
+    at MemoryRouter (/Users/juancruzrodriguez/Documents/IDRATDS/MentesQueAprenden/node_modules/react-router/dist/umd/react-router.development.js:1097:7)
+    at QueryClientProvider (file:///Users/juancruzrodriguez/Documents/IDRATDS/MentesQueAprenden/node_modules/@tanstack/react-query/build/modern/QueryClientProvider.js:20:3)
+⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition.
+⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath.
+
+stderr | src/components/chat/ChatToolResults.agenda.test.jsx > Tarjeta de agenda del chat (ver_agenda) > CP-U367 sin turnos dice para qué día no hay
+⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition.
+⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath.
+
+ ✓ src/components/chat/ConfirmCard.test.jsx (5 tests) 162ms
+ ✓ src/components/chat/ChatToolResults.agenda.test.jsx (4 tests) 19ms
+ ✓ src/pages/AgendaPage.test.jsx (2 tests) 210ms
+stderr | src/App.smoke.test.jsx > humo: login → inicio (render real de la app) > con credenciales correctas entra a la pantalla de inicio sin romperse
+⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition.
+⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath.
+
+stderr | src/components/layout/MainShell.test.jsx > MainShell (barra inferior mobile) > CP-U403 tiene Inicio y Menta; no tiene Pacientes (la lista está en Inicio) ni Agenda
+⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition.
+⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath.
+
+stderr | src/components/auth/LoginRegister.test.jsx > RegisterPage > CP-U248 un email repetido muestra el mensaje del servidor
+Not implemented: Window's scrollTo() method
+
+ ✓ src/components/layout/MainShell.test.jsx (4 tests) 146ms
+ ✓ src/hooks/useDebounce.test.js (5 tests) 17ms
+ ✓ src/components/chat/ConfirmCard.casos.test.jsx (3 tests) 103ms
+ ✓ src/services/api.anotar.test.js (6 tests) 3ms
+ ✓ src/utils/dni.test.js (13 tests) 2ms
+ ✓ src/App.smoke.test.jsx (2 tests) 503ms
+   ✓ humo: login → inicio (render real de la app) > con credenciales correctas entra a la pantalla de inicio sin romperse 363ms
+ ✓ src/utils/fechaNacimiento.test.js (6 tests) 2ms
+ ✓ src/utils/turnos.test.js (3 tests) 2ms
+ ✓ src/viewport.test.js (2 tests) 1ms
+ ✓ src/components/ui/MiniMarkdown.test.jsx (4 tests) 68ms
+ ✓ src/components/auth/LoginRegister.test.jsx (18 tests) 2227ms
+ ✓ src/App.rutas.test.jsx (18 tests) 1991ms
+   ✓ ProtectedRoute y PublicOnlyRoute > CP-U238 un profesional que entra a /admin es redirigido al inicio 1518ms
+ ✓ src/pages/NuevoPacientePage.test.jsx (15 tests) 3114ms
+
+ Test Files  28 passed (28)
+      Tests  201 passed (201)
+   Start at  17:49:21
+   Duration  5.00s (transform 851ms, setup 3.15s, collect 7.82s, tests 10.92s, environment 22.04s, prepare 1.86s)
+
+ % Coverage report from v8
+
+=============================== Coverage summary ===============================
+Statements   : 46.42% ( 2549/5490 )
+Branches     : 86.06% ( 525/610 )
+Functions    : 52.23% ( 117/224 )
+Lines        : 46.42% ( 2549/5490 )
+================================================================================
